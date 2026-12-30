@@ -1,0 +1,37 @@
+{
+  "language": "python3",
+  "slug": "python-code-review-exercises",
+  "title": {
+    "us": "Code Review",
+    "es": "Revisión de código"
+  },
+  "description": {
+    "us": "8 auto-graded exercises to review the changes that a coding agent writes: read a diff, find eight types of problems with their proof, and write useful comments.",
+    "es": "8 ejercicios autocorregidos para revisar los cambios que escribe un agente: leer un diff, encontrar ocho tipos de problemas con su prueba y escribir comentarios útiles."
+  },
+  "repository": "https://github.com/4GeeksAcademy/python-code-review-exercises",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/python-code-review-exercises/main/preview.png",
+  "difficulty": "INTERMEDIATE",
+  "duration": 3,
+  "projectType": "exercise",
+  "grading": "isolated",
+  "localhostOnly": false,
+  "gitpod": true,
+  "technologies": [
+    "python",
+    "ai-agents",
+    "code-review"
+  ],
+  "bugsLink": "https://github.com/4GeeksAcademy/python-code-review-exercises/issues/new",
+  "delivery": {
+    "instructions": "",
+    "formats": [
+      "url"
+    ],
+    "regex": ""
+  },
+  "editor": {
+    "agent": "vscode",
+    "version": "5.0"
+  }
+}
